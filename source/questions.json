@@ -1029,13 +1029,12 @@
     "CR": 0,
     "LIB": 0,
     "PC": 0,
-    "AV": 0,
     "PH": 1,
     "COM": 1,
     "U": 1
    },
    "actor": "Plenaria del Senado, votación del artículo 36 de la reforma pensional con la modificación propuesta (43 votos a favor y 40 en contra).",
-   "nuance": "La propuesta se aprobó contra la recomendación de la coordinadora ponente, Martha Peralta (Pacto Histórico). Votaron a favor el Centro Democrático y los conservadores en bloque, y en su mayoría Cambio Radical (5 contra 1), los liberales (6 contra 3) y Alianza Verde (4 contra 2). En contra votaron en bloque el Pacto Histórico y Comunes, y casi toda La U (8 contra 1).",
+   "nuance": "La propuesta se aprobó contra la recomendación de la coordinadora ponente, Martha Peralta (Pacto Histórico). Votaron a favor en bloque el Centro Democrático, los conservadores y Cambio Radical (6 votos), y en su mayoría los liberales (6 contra 3). Alianza Verde se dividió por partes iguales (3 contra 3). En contra votaron en bloque el Pacto Histórico y Comunes, y casi toda La U (8 contra 1).",
    "reliability": 3,
    "sources": [
     {
@@ -1051,8 +1050,8 @@
      0
     ],
     "CR": [
-     5,
-     1,
+     6,
+     0,
      0
     ],
     "LIB": [
@@ -1065,13 +1064,8 @@
      0,
      0
     ],
-    "AV": [
-     4,
-     2,
-     0
-    ],
     "PH": [
-     15,
+     20,
      0,
      0
     ],
@@ -1108,7 +1102,7 @@
     "U": 1
    },
    "actor": "Plenaria del Senado, votación final de la reforma (último de los ocho debates): 47 votos a favor y 43 en contra, sin llegar a los 54 necesarios.",
-   "nuance": "El Pacto Histórico, Comunes y Alianza Verde votaron en bloque a favor, y los liberales en su mayoría (8 contra 2). El Centro Democrático y los conservadores votaron en bloque en contra, igual que casi todo Cambio Radical (9 contra 1). La U se dividió (4 en contra y 3 a favor).",
+   "nuance": "El Pacto Histórico y Comunes votaron en bloque a favor, igual que casi toda Alianza Verde (9 contra 1) y la mayoría de los liberales (8 contra 2). El Centro Democrático, los conservadores y Cambio Radical votaron en bloque en contra. La U se dividió (4 en contra y 3 a favor).",
    "reliability": 3,
    "sources": [
     {
@@ -1123,7 +1117,7 @@
    "contexte": "La reforma se hundió por no alcanzar la mayoría absoluta. Un segundo intento se archivó en el Senado el 12 de diciembre de 2023, por 46 votos contra 40.",
    "split": {
     "PH": [
-     18,
+     19,
      0,
      0
     ],
@@ -1133,8 +1127,8 @@
      0
     ],
     "AV": [
-     6,
-     0,
+     9,
+     1,
      0
     ],
     "LIB": [
@@ -1143,8 +1137,8 @@
      0
     ],
     "CR": [
-     9,
-     1,
+     11,
+     0,
      0
     ],
     "PC": [
@@ -1182,10 +1176,10 @@
     "U": 0,
     "PC": 0,
     "CD": 1,
-    "CR": 1
+    "CR": 0
    },
    "actor": "Plenaria del Senado, votación de la moción de censura (16 votos a favor y 58 en contra).",
-   "nuance": "Solo el Centro Democrático la apoyó en bloque. Cambio Radical se dividió, con mayoría a favor (3 contra 2). Los conservadores votaron casi todos en contra (8 contra 1).",
+   "nuance": "Solo el Centro Democrático la apoyó en bloque. Cambio Radical se dividió, con mayoría en contra (4 contra 3). Los conservadores votaron casi todos en contra (8 contra 1), y en Alianza Verde solo un senador la apoyó (1 contra 9).",
    "reliability": 3,
    "sources": [
     {
@@ -1196,7 +1190,7 @@
    "contexte": "La moción se negó y la ministra siguió en el cargo hasta julio de 2023. Una moción de censura aprobada obliga al ministro a dejar el cargo.",
    "split": {
     "PH": [
-     14,
+     16,
      0,
      0
     ],
@@ -1206,8 +1200,8 @@
      0
     ],
     "AV": [
-     6,
-     0,
+     9,
+     1,
      0
     ],
     "LIB": [
@@ -1231,8 +1225,8 @@
      0
     ],
     "CR": [
+     4,
      3,
-     2,
      0
     ]
    }
