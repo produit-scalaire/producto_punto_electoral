@@ -1266,7 +1266,7 @@
    "contexte": "El proyecto pasó luego por la Cámara y el Senado aprobó la conciliación el 11 de diciembre de 2024, por 55 votos contra 10.",
    "split": {
     "PH": [
-     14,
+     16,
      0,
      0
     ],
@@ -1276,7 +1276,7 @@
      0
     ],
     "AV": [
-     7,
+     8,
      0,
      0
     ],
@@ -1338,7 +1338,7 @@
    "contexte": "La ley se aprobó, pero en 2024 la Corte Constitucional la declaró inexequible por un vicio en su trámite en el Senado y le dio al Congreso hasta junio de 2026 para volver a crearlo.",
    "split": {
     "PH": [
-     16,
+     17,
      0,
      0
     ],
@@ -1348,7 +1348,7 @@
      0
     ],
     "AV": [
-     7,
+     9,
      0,
      0
     ],
@@ -1363,7 +1363,7 @@
      0
     ],
     "CR": [
-     5,
+     6,
      1,
      0
     ],
@@ -1391,7 +1391,6 @@
    ],
    "positions": {
     "AV": 0,
-    "CR": 0,
     "CD": 1,
     "COM": 1,
     "LIB": 1,
@@ -1400,7 +1399,7 @@
     "U": 1
    },
    "actor": "Plenaria del Senado, votación de la proposición no avalada al artículo 5 del proyecto que crea el Ministerio de Igualdad (23 votos a favor y 50 en contra).",
-   "nuance": "La propuesta se negó. La apoyó la mayoría de Alianza Verde (4 contra 2) y de Cambio Radical (2 contra 1). Votaron en contra en bloque Comunes y La U, y en su mayoría el Pacto Histórico (14 contra 4), el Centro Democrático (7 contra 1), los conservadores (6 contra 4) y los liberales (5 contra 3).",
+   "nuance": "La propuesta se negó. La apoyó Alianza Verde (8 contra 1). Cambio Radical se dividió en partes iguales (2 y 2) y queda sin posición. Votaron en contra en bloque Comunes y La U, y en su mayoría el Pacto Histórico (14 contra 4), el Centro Democrático (7 contra 1), los conservadores (6 contra 4) y los liberales (5 contra 3).",
    "reliability": 3,
    "sources": [
     {
@@ -1411,12 +1410,7 @@
    "contexte": "La propuesta se negó; la ley se aprobó con la lista original de poblaciones.",
    "split": {
     "AV": [
-     4,
-     2,
-     0
-    ],
-    "CR": [
-     2,
+     8,
      1,
      0
     ],

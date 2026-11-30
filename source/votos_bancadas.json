@@ -504,7 +504,7 @@
  "divorcio-unilateral": {
   "_fuente": "Gaceta 325 de 2024, plenaria del Senado del 21 nov 2023 (listas nominales de la Gaceta cruzadas con el padrón de Congreso Visible); [sí, no, 0]",
   "AV": [
-   7,
+   8,
    0,
    0
   ],
@@ -534,7 +534,7 @@
    0
   ],
   "PH": [
-   14,
+   16,
    0,
    0
   ],
@@ -547,7 +547,7 @@
  "ministerio-igualdad": {
   "_fuente": "Gaceta 244 de 2023, plenaria del Senado del 12 dic 2022 (listas nominales de la Gaceta cruzadas con el padrón de Congreso Visible); [sí, no, 0]",
   "AV": [
-   7,
+   9,
    0,
    0
   ],
@@ -557,7 +557,7 @@
    0
   ],
   "CR": [
-   5,
+   6,
    1,
    0
   ],
@@ -572,7 +572,7 @@
    0
   ],
   "PH": [
-   16,
+   17,
    0,
    0
   ],
@@ -1053,8 +1053,8 @@
  "igualdad-cuidadoras-animales": {
   "_fuente": "Gaceta 244 de 2023, plenaria del Senado del 12 dic 2022 (listas nominales cruzadas con el padrón de Congreso Visible); [sí, no, 0]",
   "AV": [
-   4,
-   2,
+   8,
+   1,
    0
   ],
   "CD": [
@@ -1069,7 +1069,7 @@
   ],
   "CR": [
    2,
-   1,
+   2,
    0
   ],
   "LIB": [
