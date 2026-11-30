@@ -71,7 +71,7 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado, votación de la ponencia negativa que pedía archivar la reforma (41 votos por archivarla y 50 en contra).",
-   "nuance": "El archivo se negó y la reforma siguió su curso. Votaron por archivarla el Centro Democrático en bloque y en su mayoría los conservadores (12 contra 1) y Cambio Radical (6 contra 1). La defendieron en bloque el Pacto Histórico y Comunes, y en su mayoría los liberales (10 contra 2), Alianza Verde (6 contra 1) y La U (7 contra 3).",
+   "nuance": "El archivo se negó y la reforma siguió su curso. Votaron por archivarla en bloque los conservadores, el Centro Democrático y Cambio Radical. La defendieron en bloque el Pacto Histórico y Comunes, y en su mayoría los liberales (10 contra 2), Alianza Verde (7 contra 2) y La U (7 contra 3).",
    "reliability": 3,
    "sources": [
     {
@@ -90,7 +90,7 @@
    "contexte": "La reforma se aprobó en 2024. La Corte Constitucional devolvió después la ley a la Cámara para repetir un paso de su trámite.",
    "split": {
     "PH": [
-     14,
+     18,
      0,
      0
     ],
@@ -100,8 +100,8 @@
      0
     ],
     "AV": [
-     6,
-     1,
+     7,
+     2,
      0
     ],
     "LIB": [
@@ -115,13 +115,13 @@
      0
     ],
     "PC": [
-     12,
-     1,
+     11,
+     0,
      0
     ],
     "CR": [
-     6,
-     1,
+     8,
+     0,
      0
     ],
     "CD": [
@@ -227,7 +227,7 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado: 47 votos a favor y 49 en contra; la consulta no fue convocada.",
-   "nuance": "La U votó dividida (6 por el sí, 4 por el no) y los liberales casi por mitades (7 por el sí, 6 por el no), así que la ubicación liberal es débil. Alianza Verde votó 8 a 2 por el sí. Semanas después el Congreso revivió y aprobó la reforma laboral.",
+   "nuance": "La U votó dividida (6 por el sí, 4 por el no) y los liberales casi por mitades (7 por el sí, 6 por el no), así que la ubicación liberal es débil. Alianza Verde votó 8 a 1 por el sí. Semanas después el Congreso revivió y aprobó la reforma laboral.",
    "reliability": 3,
    "sources": [
     {
@@ -260,7 +260,7 @@
     ],
     "AV": [
      8,
-     2,
+     1,
      0
     ],
     "LIB": [
@@ -526,7 +526,7 @@
     "U": 0
    },
    "actor": "Plenaria del Senado, votación en bloque de las propuestas no avaladas a los artículos 153, 154 y 162 del Código Electoral, que eliminaban o limitaban el voto electrónico (25 votos a favor y 39 en contra).",
-   "nuance": "Las propuestas se negaron. Votaron por eliminar o limitar el voto electrónico Comunes en bloque y la mayoría del Centro Democrático (8 contra 2), Alianza Verde (4 contra 1) y el Pacto Histórico (6 contra 4). Votaron por mantenerlo en bloque Cambio Radical, los liberales y La U, y la mayoría de los conservadores (6 contra 4).",
+   "nuance": "Las propuestas se negaron. Votaron por eliminar o limitar el voto electrónico Comunes en bloque y la mayoría del Centro Democrático (8 contra 2), Alianza Verde (5 contra 1) y el Pacto Histórico (6 contra 4). Votaron por mantenerlo en bloque Cambio Radical, los liberales y La U, y la mayoría de los conservadores (6 contra 4).",
    "reliability": 3,
    "sources": [
     {
@@ -537,7 +537,7 @@
    "contexte": "Las propuestas se negaron y el texto aprobado en el Senado mantuvo el voto electrónico.",
    "split": {
     "AV": [
-     4,
+     5,
      1,
      0
     ],
@@ -562,7 +562,7 @@
      0
     ],
     "CR": [
-     7,
+     9,
      0,
      0
     ],
@@ -1029,13 +1029,12 @@
     "CR": 0,
     "LIB": 0,
     "PC": 0,
-    "AV": 0,
     "PH": 1,
     "COM": 1,
     "U": 1
    },
    "actor": "Plenaria del Senado, votación del artículo 36 de la reforma pensional con la modificación propuesta (43 votos a favor y 40 en contra).",
-   "nuance": "La propuesta se aprobó contra la recomendación de la coordinadora ponente, Martha Peralta (Pacto Histórico). Votaron a favor el Centro Democrático y los conservadores en bloque, y en su mayoría Cambio Radical (5 contra 1), los liberales (6 contra 3) y Alianza Verde (4 contra 2). En contra votaron en bloque el Pacto Histórico y Comunes, y casi toda La U (8 contra 1).",
+   "nuance": "La propuesta se aprobó contra la recomendación de la coordinadora ponente, Martha Peralta (Pacto Histórico). Votaron a favor en bloque el Centro Democrático, los conservadores y Cambio Radical (6 votos), y en su mayoría los liberales (6 contra 3). Alianza Verde se dividió por partes iguales (3 contra 3). En contra votaron en bloque el Pacto Histórico y Comunes, y casi toda La U (8 contra 1).",
    "reliability": 3,
    "sources": [
     {
@@ -1051,8 +1050,8 @@
      0
     ],
     "CR": [
-     5,
-     1,
+     6,
+     0,
      0
     ],
     "LIB": [
@@ -1065,13 +1064,8 @@
      0,
      0
     ],
-    "AV": [
-     4,
-     2,
-     0
-    ],
     "PH": [
-     15,
+     20,
      0,
      0
     ],
@@ -1108,7 +1102,7 @@
     "U": 1
    },
    "actor": "Plenaria del Senado, votación final de la reforma (último de los ocho debates): 47 votos a favor y 43 en contra, sin llegar a los 54 necesarios.",
-   "nuance": "El Pacto Histórico, Comunes y Alianza Verde votaron en bloque a favor, y los liberales en su mayoría (8 contra 2). El Centro Democrático y los conservadores votaron en bloque en contra, igual que casi todo Cambio Radical (9 contra 1). La U se dividió (4 en contra y 3 a favor).",
+   "nuance": "El Pacto Histórico y Comunes votaron en bloque a favor, igual que casi toda Alianza Verde (9 contra 1) y la mayoría de los liberales (8 contra 2). El Centro Democrático, los conservadores y Cambio Radical votaron en bloque en contra. La U se dividió (4 en contra y 3 a favor).",
    "reliability": 3,
    "sources": [
     {
@@ -1123,7 +1117,7 @@
    "contexte": "La reforma se hundió por no alcanzar la mayoría absoluta. Un segundo intento se archivó en el Senado el 12 de diciembre de 2023, por 46 votos contra 40.",
    "split": {
     "PH": [
-     18,
+     19,
      0,
      0
     ],
@@ -1133,8 +1127,8 @@
      0
     ],
     "AV": [
-     6,
-     0,
+     9,
+     1,
      0
     ],
     "LIB": [
@@ -1143,8 +1137,8 @@
      0
     ],
     "CR": [
-     9,
-     1,
+     11,
+     0,
      0
     ],
     "PC": [
@@ -1182,10 +1176,10 @@
     "U": 0,
     "PC": 0,
     "CD": 1,
-    "CR": 1
+    "CR": 0
    },
    "actor": "Plenaria del Senado, votación de la moción de censura (16 votos a favor y 58 en contra).",
-   "nuance": "Solo el Centro Democrático la apoyó en bloque. Cambio Radical se dividió, con mayoría a favor (3 contra 2). Los conservadores votaron casi todos en contra (8 contra 1).",
+   "nuance": "Solo el Centro Democrático la apoyó en bloque. Cambio Radical se dividió, con mayoría en contra (4 contra 3). Los conservadores votaron casi todos en contra (8 contra 1), y en Alianza Verde solo un senador la apoyó (1 contra 9).",
    "reliability": 3,
    "sources": [
     {
@@ -1196,7 +1190,7 @@
    "contexte": "La moción se negó y la ministra siguió en el cargo hasta julio de 2023. Una moción de censura aprobada obliga al ministro a dejar el cargo.",
    "split": {
     "PH": [
-     14,
+     16,
      0,
      0
     ],
@@ -1206,8 +1200,8 @@
      0
     ],
     "AV": [
-     6,
-     0,
+     9,
+     1,
      0
     ],
     "LIB": [
@@ -1231,8 +1225,8 @@
      0
     ],
     "CR": [
+     4,
      3,
-     2,
      0
     ]
    }
@@ -1272,7 +1266,7 @@
    "contexte": "El proyecto pasó luego por la Cámara y el Senado aprobó la conciliación el 11 de diciembre de 2024, por 55 votos contra 10.",
    "split": {
     "PH": [
-     14,
+     16,
      0,
      0
     ],
@@ -1282,7 +1276,7 @@
      0
     ],
     "AV": [
-     7,
+     8,
      0,
      0
     ],
@@ -1344,7 +1338,7 @@
    "contexte": "La ley se aprobó, pero en 2024 la Corte Constitucional la declaró inexequible por un vicio en su trámite en el Senado y le dio al Congreso hasta junio de 2026 para volver a crearlo.",
    "split": {
     "PH": [
-     16,
+     17,
      0,
      0
     ],
@@ -1354,7 +1348,7 @@
      0
     ],
     "AV": [
-     7,
+     9,
      0,
      0
     ],
@@ -1369,7 +1363,7 @@
      0
     ],
     "CR": [
-     5,
+     6,
      1,
      0
     ],
@@ -1397,7 +1391,6 @@
    ],
    "positions": {
     "AV": 0,
-    "CR": 0,
     "CD": 1,
     "COM": 1,
     "LIB": 1,
@@ -1406,7 +1399,7 @@
     "U": 1
    },
    "actor": "Plenaria del Senado, votación de la proposición no avalada al artículo 5 del proyecto que crea el Ministerio de Igualdad (23 votos a favor y 50 en contra).",
-   "nuance": "La propuesta se negó. La apoyó la mayoría de Alianza Verde (4 contra 2) y de Cambio Radical (2 contra 1). Votaron en contra en bloque Comunes y La U, y en su mayoría el Pacto Histórico (14 contra 4), el Centro Democrático (7 contra 1), los conservadores (6 contra 4) y los liberales (5 contra 3).",
+   "nuance": "La propuesta se negó. La apoyó Alianza Verde (8 contra 1). Cambio Radical se dividió en partes iguales (2 y 2) y queda sin posición. Votaron en contra en bloque Comunes y La U, y en su mayoría el Pacto Histórico (14 contra 4), el Centro Democrático (7 contra 1), los conservadores (6 contra 4) y los liberales (5 contra 3).",
    "reliability": 3,
    "sources": [
     {
@@ -1417,12 +1410,7 @@
    "contexte": "La propuesta se negó; la ley se aprobó con la lista original de poblaciones.",
    "split": {
     "AV": [
-     4,
-     2,
-     0
-    ],
-    "CR": [
-     2,
+     8,
      1,
      0
     ],

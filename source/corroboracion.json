@@ -2,10 +2,10 @@
  "_descripcion": "Corroboración de los conteos por bancada contra las fuentes oficiales (actas de la Gaceta del Congreso y registros de votación). Estados: coincide, corregido, discrepancia, acta no encontrada.",
  "votaciones": {
   "consulta-popular": {
-   "revision": "2026-11-26",
+   "revision": "2026-11-28",
    "acta": "https://apicongresovisible.uniandes.edu.co/uploads/proyecto-ley/13271/989/25.pdf",
-   "estado": "coincide",
-   "diferencias": "El acta ya está publicada: Acta 70 de la plenaria del Senado del 14 de mayo de 2025 (Gaceta 989 de 2025, págs. 68-69), con la votación nominal (47 sí, 49 no), igual en totales a la certificación usada antes. Cruzando los 96 nombres con el padrón de Congreso Visible coinciden LIB [7,6], U [6,4], CR [0,8] (con Farelo, coalición Cambio Radical-Alma), CD [0,13] y COM [5,0]. Seis senadores que llegaron como reemplazos (Bernal, Estrada, Muñoz Lopera, Pérez Pérez y Silva Idrobo por el sí; Andrade por el no) no están en el padrón de 2022 al que se tuvo acceso en esta revisión: los conteos de PH [19,0], AV [8,2] y PC [0,12] coinciden si Andrade es conservadora y tres de los cinco reemplazos del sí son del Pacto Histórico (Silva Idrobo lo es según Congreso Visible); no se pudo confirmar a los otros. No se tocaron los conteos; se agregó el acta a las fuentes."
+   "estado": "corregido",
+   "diferencias": "Acta 70 de la plenaria del Senado del 14 de mayo de 2025 (Gaceta 989 de 2025), con la votación nominal: 47 sí y 49 no; los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta. Los seis reemplazos ya figuran con partido: Estrada, Pérez Pérez, Silva Idrobo y Bernal (Pacto Histórico) y Muñoz (Verde Oxígeno, partido pequeño) por el sí; Esperanza Andrade (conservadora) por el no. PH [19,0], COM [5,0], LIB [7,6], U [6,4], CR [0,8], PC [0,12] y CD [0,13] coinciden. Cambio: AV [8,2]→[8,1], porque Sor Berenice Bedoya (por el no) se cuenta con los partidos pequeños, como en las demás votaciones; Pulido es el único no de Alianza Verde. Ninguna posición cambia; se corrigió el texto de resultados."
   },
   "reforma-salud-2025": {
    "revision": "2026-11-24",
@@ -66,6 +66,55 @@
    "acta": "https://apicongresovisible.uniandes.edu.co/uploads/votacion/14430/gaceta_121.pdf",
    "estado": "corregido",
    "diferencias": "Acta 22 de la plenaria del Senado del 2 de noviembre de 2022 (Gaceta 121 de 2023), con la votación nominal; los nombres se cruzaron de nuevo con el padrón de Congreso Visible (112 senadores 2022-2026, con reemplazos). Eliminación de los artículos 42 y 43: 24 sí y 59 no, como decía la pregunta. Cambios [sí a eliminar, no]: PH [0,18]→[0,19] (faltaba Martha Peralta); AV [0,6]→[0,8] (faltaban Castellanos y Moreno Hurtado; Bedoya, en contra, va con los partidos pequeños); CR [5,0]→[6,0] (Benedetti, Char, Jiménez, Lobo Chinchilla, Motoa y Pérez Oyuela). LIB [4,8], U [1,8], PC [2,10], CD [7,0] y COM [0,4] coinciden. Ninguna posición cambia."
+  },
+  "reforma-pensional": {
+   "revision": "2026-11-28",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202024/GC%201711%20DE%202024.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta de la plenaria del Senado del 3 de abril de 2024 (Gaceta 1711 de 2024), votación nominal de la ponencia negativa: 41 sí al archivo y 50 no, como decía la pregunta; los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta. El presidente, Efraín Cepeda (conservador), figura en las dos listas, así que no se cuenta (40 sí, 49 no). Cambios [sí al archivo, no]: CR [6,1]→[8,0] (González, Luna, Motoa, Jiménez, Pérez Oyuela, Benedetti, Farelo y Lobo Chinchilla; ninguno en contra); PC [12,1]→[11,0] (sin Cepeda); PH [0,14]→[0,18] (faltaban reemplazos como Estrada, Pérez Pérez, Silva Idrobo y Bernal, y Martha Peralta); AV [1,6]→[2,7] (Name y Pulido por el archivo; Lozano, Asprilla, Díaz, Espitia, Ávila, Echeverri y Moreno Hurtado en contra; Sor Berenice Bedoya, en contra, va con los partidos pequeños, como antes). CD [10,0], COM [0,4], LIB [2,10] y U [3,7] coinciden. Ninguna posición cambia; se corrigió el texto de resultados."
+  },
+  "voto-electronico": {
+   "revision": "2026-11-28",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%201257%20DE%202023.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta de la plenaria del Senado del 16 de mayo de 2023 (Gaceta 1257 de 2023), votación en bloque de las proposiciones no avaladas a los artículos 153, 154 y 162: 25 sí y 39 no, como decía la pregunta; los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta. Cambios [sí a eliminar o limitar, no]: AV [4,1]→[5,1] (Lozano, Asprilla, Díaz, Espitia y Ávila por el sí; Moreno Hurtado por el no; Bedoya, por el no, va con los partidos pequeños); CR [0,7]→[0,9] (González, Motoa, Pérez Oyuela, Benedetti, Farelo, Díaz, Lobo Chinchilla, Zabaraín y Castañeda). CD [8,2], COM [2,0], LIB [0,8], PC [4,6], PH [6,4] y U [0,6] coinciden. Ninguna posición cambia; se corrigió el texto de resultados."
+  },
+  "pension-semanas-mujeres": {
+   "revision": "2026-11-29",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202024/GC%201813%20DE%202024.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta 57 de la plenaria del Senado del 17 de abril de 2024 (Gaceta 1813 de 2024), votación nominal del artículo 36 con la proposición modificativa: 43 sí y 40 no, como decía la pregunta. Los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta; además se revisaron a mano en el texto del acta las listas de Alianza Verde, Cambio Radical y el Pacto Histórico. Sor Berenice Bedoya va con los partidos pequeños, como en las demás votaciones. Cambios [sí, no]: PH [0,15]→[0,20] (faltaban, entre otros, los reemplazos Estrada, Pérez Pérez, Silva Idrobo y Bernal, y Martha Peralta); CR [5,1]→[6,0] (González, Luna, Motoa, Benedetti, Zabaraín y Castañeda; ninguno en contra); AV [4,2]→[3,3] (Lozano, Castellanos y Echeverri por el sí; Asprilla, Espitia y Ávila por el no), así que Alianza Verde pasa de «bajarlo a 850 semanas» a sin posición. CD [9,0], COM [0,5], LIB [6,3], U [1,8] y PC [11,0] coinciden. Se ajustó el texto de resultados."
+  },
+  "cannabis-uso-adulto": {
+   "revision": "2026-11-29",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%201361%20DE%202023.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta de la plenaria del Senado del 20 de junio de 2023 (Gaceta 1361 de 2023), votación nominal de la proposición positiva del Acto Legislativo 33 de 2022 Senado: 47 sí y 43 no, como decía la pregunta. Los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta; además se revisaron a mano en el texto del acta las listas de Alianza Verde, Cambio Radical y el Pacto Histórico. Sor Berenice Bedoya va con los partidos pequeños, como en las demás votaciones. Cambios [sí, no]: PH [18,0]→[19,0]; AV [6,0]→[9,1] (Pulido, por el no, es el único voto en contra de Alianza Verde); CR [1,9]→[0,11] (ningún senador de Cambio Radical votó por el sí). COM [5,0], LIB [8,2], U [3,4], PC [0,12] y CD [0,12] coinciden. Ninguna posición cambia; se corrigió el texto de resultados, que decía que Alianza Verde votó en bloque y que Cambio Radical tuvo un voto a favor."
+  },
+  "censura-irene-velez": {
+   "revision": "2026-11-29",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%200433%20DE%202023.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta 42 de la plenaria del Senado del 29 de marzo de 2023 (Gaceta 433 de 2023), votación nominal de la moción de censura: 16 sí y 58 no, como decía la pregunta. Los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta; además se revisaron a mano en el texto del acta las listas de Alianza Verde, Cambio Radical y el Pacto Histórico. Sor Berenice Bedoya va con los partidos pequeños, como en las demás votaciones. Cambios [sí, no]: PH [0,14]→[0,16]; AV [0,6]→[1,9] (Pulido por la censura); CR [3,2]→[3,4] (Benedetti, Luna y Motoa por el sí; Díaz Contreras, Farelo, González Villa y Lobo Chinchilla por el no), así que Cambio Radical pasa de «la apoyo» a «la rechazo» (débil). COM [0,4], LIB [0,10], U [0,6], PC [1,8] y CD [10,0] coinciden. Se ajustó el texto de resultados."
+  },
+  "divorcio-unilateral": {
+   "revision": "2026-11-30",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202024/GC%200325%20DE%202024.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta de la plenaria del Senado del 21 de noviembre de 2023 (Gaceta 325 de 2024), votación nominal de la omisión de la lectura y el articulado en bloque en segundo debate: 59 sí y 11 no, como decía la pregunta; los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta. Sor Berenice Bedoya va con los partidos pequeños, como en las demás votaciones. Cambios [sí, no]: PH [14,0]→[16,0]; AV [7,0]→[8,0]. COM [3,0], LIB [4,2], U [8,0], CR [8,0], PC [5,5] y CD [5,3] coinciden. Ninguna posición cambia (los conservadores siguen empatados y sin posición)."
+  },
+  "ministerio-igualdad": {
+   "revision": "2026-11-30",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%200244%20DE%202023.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta de la plenaria del Senado del 12 de diciembre de 2022 (Gaceta 244 de 2023), votación nominal de la proposición positiva con que termina el informe de ponencia del Proyecto de ley 222 de 2022 Senado: 66 sí y 11 no, como decía la pregunta; los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta. Sor Berenice Bedoya va con los partidos pequeños, como en las demás votaciones. Cambios [sí, no]: PH [16,0]→[17,0]; AV [7,0]→[9,0]; CR [5,1]→[6,1] (Jiménez López, único no). COM [4,0], LIB [8,0], U [8,0], PC [11,1] y CD [0,9] coinciden. Ninguna posición cambia."
+  },
+  "igualdad-cuidadoras-animales": {
+   "revision": "2026-11-30",
+   "acta": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%200244%20DE%202023.PDF",
+   "estado": "corregido",
+   "diferencias": "Acta de la plenaria del Senado del 12 de diciembre de 2022 (Gaceta 244 de 2023), votación nominal de la proposición no avalada al artículo 5 presentada por Andrea Padilla: 23 sí y 50 no, como decía la pregunta; los nombres se cruzaron con el padrón actual de Congreso Visible (Senado 2022-2026, con reemplazos), con el script de extracción del ranking de senadores (PR #1), que valida cada lista contra los totales que anuncia el acta. Sor Berenice Bedoya va con los partidos pequeños, como en las demás votaciones. Las listas de Cambio Radical se revisaron además a mano en el texto del acta. Cambios [sí, no]: AV [4,2]→[8,1] (Lozano, Asprilla, Espitia, Padilla, Pulido, Ávila, Castellanos y Moreno Hurtado por el sí; Echeverri por el no); CR [2,1]→[2,2] (Castañeda y Jiménez López por el sí; Lobo Chinchilla y Zabaraín por el no), así que Cambio Radical pasa de «incluirlas» a sin posición. COM [0,4], PH [4,14], LIB [3,5], U [0,9], PC [4,6] y CD [1,7] coinciden. Se corrigió el texto de resultados."
   }
- }
+ },
+ "_pendientes": "Ademas de las votaciones marcadas como pendientes: el cruce con el padrón actual de Congreso Visible (PR #1) dio conteos distintos en varias votaciones. En cada revisión, reconstruir el padrón con los reemplazos y comparar todos los conteos ya registrados, no solo los nuevos. Cruce del 2026-11-29: con el padrón actual, las listas ya extraídas por el script del PR #1 (votos_senadores.json) dan conteos distintos de votos_bancadas.json, sobre todo en PH, AV y CR, en todas las votaciones del Senado aún no revisadas (singapur-alianza-pacifico, campesinado-consulta-previa, jurisdiccion-agraria, pnd-comision-verdad, pnd-concesiones-forestales, transferencias-energia-renovable, congresistas-otra-actividad, gas-vivienda-social), y también en presupuesto-2023 (ya marcado como corregido: el script da PH 12, AV 6 y CR 8 por el sí, contra 13, 5 y 6 registrados), que hay que volver a revisar contra el acta. El 2026-11-30 se revisaron contra el acta divorcio-unilateral, ministerio-igualdad e igualdad-cuidadoras-animales."
 }
