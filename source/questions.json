@@ -1467,7 +1467,7 @@
     "COM": 1
    },
    "actor": "Plenaria del Senado, votación de la proposición con que termina el informe de ponencia del proyecto de ley que aprueba el acuerdo (71 votos a favor y 12 en contra).",
-   "nuance": "Casi todo el Senado votó a favor. Comunes votó en contra en bloque. El Pacto Histórico se dividió: 9 a favor y 7 en contra.",
+   "nuance": "Casi todo el Senado votó a favor. Comunes votó en contra en bloque. El Pacto Histórico se dividió: 10 a favor y 7 en contra.",
    "reliability": 3,
    "sources": [
     {
@@ -1478,12 +1478,12 @@
    "contexte": "Es uno de los pocos votos de libre comercio de este Congreso.",
    "split": {
     "PH": [
-     9,
+     10,
      7,
      0
     ],
     "AV": [
-     5,
+     8,
      0,
      0
     ],
@@ -1498,7 +1498,7 @@
      0
     ],
     "CR": [
-     5,
+     7,
      0,
      0
     ],
@@ -1539,8 +1539,8 @@
     "AV": 1,
     "CR": 1
    },
-   "actor": "Plenaria del Senado, votación de la proposición que agregaba ese inciso al artículo 1 de la reforma (34 votos a favor y 43 en contra).",
-   "nuance": "La propuesta se negó. La apoyaron en bloque el Centro Democrático y los liberales, y en su mayoría los conservadores (6 contra 2) y La U (5 contra 1). La rechazaron en bloque el Pacto Histórico, Comunes y Cambio Radical, y la mayoría de Alianza Verde (4 contra 1). El ponente, Alexánder López, dijo que el texto no creaba ninguna consulta previa.",
+   "actor": "Plenaria del Senado, votación de la proposición que agregaba ese inciso al artículo 1 de la reforma (34 votos a favor y 42 en contra).",
+   "nuance": "La propuesta se negó. La apoyaron en bloque el Centro Democrático y los liberales, y en su mayoría los conservadores (6 contra 2) y La U (5 contra 1). La rechazaron en bloque el Pacto Histórico, Comunes y Cambio Radical, y la mayoría de Alianza Verde (7 contra 1). El ponente, Alexánder López, dijo que el texto no creaba ninguna consulta previa.",
    "reliability": 3,
    "sources": [
     {
@@ -1571,7 +1571,7 @@
      0
     ],
     "PH": [
-     19,
+     20,
      0,
      0
     ],
@@ -1581,7 +1581,7 @@
      0
     ],
     "AV": [
-     4,
+     7,
      1,
      0
     ],
@@ -1612,7 +1612,7 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado, aprobación de la reforma en su debate (59 votos a favor y 6 en contra).",
-   "nuance": "Votaron a favor todas las bancadas presentes salvo el Centro Democrático (5 en contra y 1 a favor), que antes había pedido archivarla. Casi ningún senador de Cambio Radical votó, por lo que queda sin posición.",
+   "nuance": "Votaron a favor todas las bancadas presentes salvo el Centro Democrático (5 en contra y 1 a favor), que antes había pedido archivarla. Ningún senador de Cambio Radical votó, por lo que queda sin posición.",
    "reliability": 3,
    "sources": [
     {
@@ -1633,7 +1633,7 @@
      0
     ],
     "AV": [
-     6,
+     9,
      0,
      0
     ],
