@@ -714,8 +714,8 @@
  "congresistas-otra-actividad": {
   "_fuente": "Gaceta 19 de 2024, plenaria del Senado del 22 ago 2023 (listas nominales cruzadas con el padrón de Congreso Visible); [sí, no, 0]",
   "AV": [
-   4,
-   4,
+   3,
+   8,
    0
   ],
   "CD": [
@@ -729,12 +729,12 @@
    0
   ],
   "CR": [
-   5,
+   6,
    3,
    0
   ],
   "LIB": [
-   10,
+   11,
    0,
    0
   ],
@@ -744,7 +744,7 @@
    0
   ],
   "PH": [
-   5,
+   8,
    9,
    0
   ],
@@ -944,8 +944,8 @@
    0
   ],
   "CR": [
-   5,
-   1,
+   6,
+   0,
    0
   ],
   "LIB": [
@@ -959,8 +959,8 @@
    0
   ],
   "PH": [
-   2,
-   9,
+   3,
+   10,
    0
   ],
   "U": [

@@ -1895,10 +1895,11 @@
     "U": 0,
     "CR": 0,
     "PH": 1,
-    "COM": 1
+    "COM": 1,
+    "AV": 1
    },
    "actor": "Plenaria del Senado, votación del artículo nuevo en el proyecto de ley que modifica el régimen salarial de los congresistas (63 votos a favor y 31 en contra).",
-   "nuance": "El artículo se aprobó. Lo apoyaron en bloque el Centro Democrático, los liberales, los conservadores y La U, y la mayoría de Cambio Radical (5 contra 3). Comunes votó en bloque en contra y el Pacto Histórico en su mayoría (9 contra 5). Alianza Verde se partió en dos (4 y 4) y queda sin posición. El ponente, Jonathan Pulido, votó en contra citando el artículo 180 de la Constitución.",
+   "nuance": "El artículo se aprobó. Lo apoyaron en bloque el Centro Democrático, los liberales, los conservadores y La U, y la mayoría de Cambio Radical (6 contra 3). Votaron en contra Comunes en bloque, la mayoría de Alianza Verde (8 contra 3) y, por muy poco, el Pacto Histórico (9 contra 8). El ponente, Jonathan Pulido, votó en contra citando el artículo 180 de la Constitución.",
    "reliability": 3,
    "sources": [
     {
@@ -1914,7 +1915,7 @@
      0
     ],
     "LIB": [
-     10,
+     11,
      0,
      0
     ],
@@ -1929,18 +1930,23 @@
      0
     ],
     "CR": [
-     5,
+     6,
      3,
      0
     ],
     "PH": [
      9,
-     5,
+     8,
      0
     ],
     "COM": [
      5,
      0,
+     0
+    ],
+    "AV": [
+     8,
+     3,
      0
     ]
    }
@@ -1965,7 +1971,7 @@
     "COM": 1
    },
    "actor": "Plenaria del Senado, votación de la ponencia para segundo debate del proyecto de ley 231 de 2022 Senado (46 votos a favor y 21 en contra).",
-   "nuance": "La ponencia se aprobó. La apoyaron en bloque el Centro Democrático, los conservadores y los liberales, y en su mayoría La U (8 contra 1) y Cambio Radical (5 contra 1). Votaron en contra Comunes en bloque y la mayoría del Pacto Histórico (9 contra 2). Alianza Verde se partió en dos (3 y 3): queda sin posición.",
+   "nuance": "La ponencia se aprobó. La apoyaron en bloque el Centro Democrático, los conservadores, los liberales y Cambio Radical, y en su mayoría La U (8 contra 1). Votaron en contra Comunes en bloque y la mayoría del Pacto Histórico (10 contra 3). Alianza Verde se partió en dos (3 y 3): queda sin posición.",
    "reliability": 3,
    "sources": [
     {
@@ -1981,8 +1987,8 @@
      0
     ],
     "CR": [
-     5,
-     1,
+     6,
+     0,
      0
     ],
     "LIB": [
@@ -2001,8 +2007,8 @@
      0
     ],
     "PH": [
-     9,
-     2,
+     10,
+     3,
      0
     ],
     "COM": [
