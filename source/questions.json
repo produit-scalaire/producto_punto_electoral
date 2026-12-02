@@ -1680,7 +1680,7 @@
     "U": 1
    },
    "actor": "Plenaria del Senado, votación de la proposición que eliminaba el artículo 8 del Plan Nacional de Desarrollo (50 votos a favor de eliminarlo y 31 en contra).",
-   "nuance": "El Senado eliminó el artículo. Votaron por eliminarlo en bloque el Centro Democrático y La U, y en su mayoría los conservadores (10 contra 1), los liberales (6 contra 2) y Cambio Radical (4 contra 1). Lo defendieron Comunes en bloque, el Pacto Histórico (15 contra 1) y la mayoría de Alianza Verde (4 contra 2). Una petición posterior para reabrir la votación se negó (34 contra 48).",
+   "nuance": "El Senado eliminó el artículo. Votaron por eliminarlo en bloque el Centro Democrático y La U, y en su mayoría los conservadores (10 contra 1), los liberales (6 contra 2) y Cambio Radical (6 contra 1). Lo defendieron Comunes en bloque, el Pacto Histórico (16 contra 1) y la mayoría de Alianza Verde (5 contra 3). Una petición posterior para reabrir la votación se negó (34 contra 48).",
    "reliability": 3,
    "sources": [
     {
@@ -1691,7 +1691,7 @@
    "contexte": "El Plan Nacional de Desarrollo quedó como Ley 2294 de 2023. Esta pregunta refleja la votación del Senado, no el texto final conciliado con la Cámara.",
    "split": {
     "PH": [
-     15,
+     16,
      1,
      0
     ],
@@ -1701,8 +1701,8 @@
      0
     ],
     "AV": [
-     4,
-     2,
+     5,
+     3,
      0
     ],
     "CD": [
@@ -1711,7 +1711,7 @@
      0
     ],
     "CR": [
-     4,
+     6,
      1,
      0
     ],
@@ -1753,7 +1753,7 @@
     "U": 1
    },
    "actor": "Plenaria del Senado, votación de la proposición que eliminaba el artículo 49 del Plan Nacional de Desarrollo (41 votos a favor de eliminarlo y 44 en contra).",
-   "nuance": "El artículo se mantuvo por tres votos. Votaron por eliminarlo en bloque el Centro Democrático y La U, y en su mayoría los conservadores (9 contra 2) y Cambio Radical (3 contra 1). Lo defendieron en bloque el Pacto Histórico y Comunes, y en su mayoría Alianza Verde (7 contra 1) y los liberales (5 contra 3).",
+   "nuance": "El artículo se mantuvo por tres votos. Votaron por eliminarlo en bloque el Centro Democrático y La U, y en su mayoría los conservadores (9 contra 2) y Cambio Radical (5 contra 1). Lo defendieron en bloque el Pacto Histórico y Comunes, y en su mayoría Alianza Verde (10 contra 1) y los liberales (5 contra 3).",
    "reliability": 3,
    "sources": [
     {
@@ -1764,7 +1764,7 @@
    "contexte": "El Plan Nacional de Desarrollo quedó como Ley 2294 de 2023. Esta pregunta refleja la votación del Senado, no el texto final conciliado con la Cámara.",
    "split": {
     "PH": [
-     16,
+     17,
      0,
      0
     ],
@@ -1774,7 +1774,7 @@
      0
     ],
     "AV": [
-     7,
+     10,
      1,
      0
     ],
@@ -1789,7 +1789,7 @@
      0
     ],
     "CR": [
-     3,
+     5,
      1,
      0
     ],
@@ -1826,7 +1826,7 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado, votación de las propuestas de eliminar el artículo 207 del Plan Nacional de Desarrollo (59 votos por eliminarlo y 21 en contra).",
-   "nuance": "El Senado eliminó el artículo. Votaron por eliminarlo en bloque el Centro Democrático, Cambio Radical, los liberales y La U, y en su mayoría los conservadores (8 contra 1) y Alianza Verde (6 contra 1), aunque esta bancada es de la coalición de gobierno. Solo lo defendieron Comunes en bloque y el Pacto Histórico (13 contra 1).",
+   "nuance": "El Senado eliminó el artículo. Votaron por eliminarlo en bloque el Centro Democrático, Cambio Radical, los liberales, La U y Alianza Verde (10 votos, aunque esta bancada es de la coalición de gobierno), y en su mayoría los conservadores (8 contra 1). Solo lo defendieron Comunes en bloque y el Pacto Histórico (14 contra 1).",
    "reliability": 3,
    "sources": [
     {
@@ -1837,7 +1837,7 @@
    "contexte": "El Plan Nacional de Desarrollo quedó como Ley 2294 de 2023. Esta pregunta refleja la votación del Senado, no el texto final conciliado con la Cámara.",
    "split": {
     "PH": [
-     13,
+     14,
      1,
      0
     ],
@@ -1847,8 +1847,8 @@
      0
     ],
     "AV": [
-     6,
-     1,
+     10,
+     0,
      0
     ],
     "LIB": [
@@ -1862,7 +1862,7 @@
      0
     ],
     "CR": [
-     6,
+     8,
      0,
      0
     ],

@@ -757,8 +757,8 @@
  "pnd-comision-verdad": {
   "_fuente": "Gaceta 889 de 2023, plenaria del Senado del 2 may 2023 (listas nominales cruzadas con el padrón de Congreso Visible); [sí a eliminar, no, 0]",
   "AV": [
-   2,
-   4,
+   3,
+   5,
    0
   ],
   "CD": [
@@ -772,7 +772,7 @@
    0
   ],
   "CR": [
-   4,
+   6,
    1,
    0
   ],
@@ -788,7 +788,7 @@
   ],
   "PH": [
    1,
-   15,
+   16,
    0
   ],
   "U": [
@@ -801,7 +801,7 @@
   "_fuente": "Gaceta 889 de 2023, plenaria del Senado del 2 may 2023 (listas nominales cruzadas con el padrón de Congreso Visible); [sí a eliminar, no, 0]",
   "AV": [
    1,
-   7,
+   10,
    0
   ],
   "CD": [
@@ -815,7 +815,7 @@
    0
   ],
   "CR": [
-   3,
+   5,
    1,
    0
   ],
@@ -831,7 +831,7 @@
   ],
   "PH": [
    0,
-   16,
+   17,
    0
   ],
   "U": [
@@ -886,8 +886,8 @@
  "transferencias-energia-renovable": {
   "_fuente": "Gaceta 889 de 2023, plenaria del Senado del 2 may 2023 (listas nominales cruzadas con el padrón de Congreso Visible); [sí a eliminar, no, 0]",
   "AV": [
-   6,
-   1,
+   10,
+   0,
    0
   ],
   "CD": [
@@ -901,7 +901,7 @@
    0
   ],
   "CR": [
-   6,
+   8,
    0,
    0
   ],
@@ -917,7 +917,7 @@
   ],
   "PH": [
    1,
-   13,
+   14,
    0
   ],
   "U": [
