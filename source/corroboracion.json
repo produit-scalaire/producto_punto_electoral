@@ -1,5 +1,5 @@
 {
- "_descripcion": "Corroboración de los conteos por bancada contra las fuentes oficiales (actas de la Gaceta del Congreso y registros de votación). Estados: coincide, corregido, discrepancia, acta no encontrada.",
+ "_descripcion": "Corroboración de los conteos por bancada contra las fuentes oficiales (actas de la Gaceta del Congreso y registros de votación). Estados: coincide, corregido, discrepancia, acta no encontrada. Regla (pedida por Daniel el 9 de diciembre de 2026): una votación que ya tiene entrada aquí, con cualquier estado (incluidos «discrepancia» y «acta no encontrada»), cuenta como revisada y no se vuelve a buscar. La tarea nocturna solo verifica votaciones de questions.json o votos_bancadas.json que todavía no tienen entrada, es decir, preguntas agregadas después; si no hay ninguna, no busca nada, no hace commit y termina.",
  "votaciones": {
   "consulta-popular": {
    "revision": "2026-11-28",
