@@ -1281,7 +1281,7 @@
      0
     ],
     "AV": [
-     6,
+     5,
      0,
      0
     ],
@@ -2049,7 +2049,7 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado, reforma política (Proyecto de Acto Legislativo 18 de 2022 Senado), votación de las propuestas de eliminar el artículo 6 (25 votos por eliminarlo y 57 en contra).",
-   "nuance": "El artículo se mantuvo. Votaron por eliminarlo Cambio Radical en bloque (8 votos), el Centro Democrático (9 contra 1) y Alianza Verde (6 contra 3). Lo defendieron en bloque los conservadores, La U, el Pacto Histórico y Comunes, y en su mayoría los liberales (10 contra 2).",
+   "nuance": "El artículo se mantuvo. Votaron por eliminarlo Cambio Radical en bloque (8 votos), el Centro Democrático (9 contra 1) y Alianza Verde (6 contra 2). Lo defendieron en bloque los conservadores, La U, el Pacto Histórico y Comunes, y en su mayoría los liberales (10 contra 2).",
    "reliability": 3,
    "sources": [
     {
@@ -2071,7 +2071,7 @@
     ],
     "AV": [
      6,
-     3,
+     2,
      0
     ],
     "LIB": [
@@ -2122,8 +2122,8 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado, prórroga de la Ley 418 de 1997 (Proyecto de Ley 181 de 2022 Senado), votación del artículo 12 como venía en la ponencia (34 votos a favor y 46 en contra).",
-   "nuance": "El artículo fue negado. Lo apoyaron Comunes en bloque, el Pacto Histórico (16 contra 1) y Cambio Radical (3 contra 1). Votaron en contra en bloque los conservadores y el Centro Democrático, y en su mayoría Alianza Verde (8 contra 3), los liberales (5 contra 2) y La U, por un solo voto (5 contra 4).",
-   "reliability": 2,
+   "nuance": "El artículo fue negado. Lo apoyaron Comunes en bloque, el Pacto Histórico (16 contra 1) y Cambio Radical (3 contra 1). Votaron en contra en bloque los conservadores y el Centro Democrático, y en su mayoría Alianza Verde (7 contra 3), los liberales (5 contra 2) y La U, por un solo voto (5 contra 4).",
+   "reliability": 3,
    "sources": [
     {
      "name": "Gaceta del Congreso 7 de 2023 (acta 18 de la plenaria del Senado del 24 de octubre de 2022, con la votación nominal)",
@@ -2143,7 +2143,7 @@
      0
     ],
     "AV": [
-     8,
+     7,
      3,
      0
     ],
@@ -2195,7 +2195,7 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado, Plan Nacional de Desarrollo, votación de la propuesta de eliminar el artículo 30 (31 votos por eliminarlo y 36 en contra).",
-   "nuance": "El artículo se mantuvo. Votaron por eliminarlo en bloque el Centro Democrático (13 votos), los conservadores (6), La U (5) y Cambio Radical (4). Lo defendieron en bloque el Pacto Histórico y Comunes, y en su mayoría Alianza Verde (7 contra 1) y los liberales (6 contra 1).",
+   "nuance": "El artículo se mantuvo. Votaron por eliminarlo en bloque el Centro Democrático (13 votos), los conservadores (6), La U (5) y Cambio Radical (4). Lo defendieron en bloque el Pacto Histórico y Comunes, y en su mayoría Alianza Verde (6 contra 1) y los liberales (6 contra 1).",
    "reliability": 3,
    "sources": [
     {
@@ -2216,7 +2216,7 @@
      0
     ],
     "AV": [
-     7,
+     6,
      1,
      0
     ],
@@ -2289,7 +2289,7 @@
      0
     ],
     "AV": [
-     6,
+     5,
      0,
      0
     ],
@@ -2333,7 +2333,6 @@
    "positions": {
     "COM": 0,
     "PH": 1,
-    "AV": 0,
     "LIB": 0,
     "U": 0,
     "CR": 0,
@@ -2341,7 +2340,7 @@
     "CD": 0
    },
    "actor": "Plenaria del Senado, aprobación del informe de ponencia del Proyecto de Ley 05 de 2022 Senado en segundo debate (50 votos a favor y 14 en contra).",
-   "nuance": "Solo el Pacto Histórico votó en contra (10 contra 1). Votaron a favor en bloque los liberales, La U, el Centro Democrático y Comunes, y en su mayoría Cambio Radical (8 contra 1), los conservadores (7 contra 1) y Alianza Verde (3 contra 2).",
+   "nuance": "Solo el Pacto Histórico votó en contra (10 contra 1). Votaron a favor en bloque los liberales, La U, el Centro Democrático y Comunes, y en su mayoría Cambio Radical (8 contra 1) y los conservadores (7 contra 1). Alianza Verde se dividió en partes iguales (2 contra 2).",
    "reliability": 3,
    "sources": [
     {
@@ -2359,11 +2358,6 @@
     "PH": [
      10,
      1,
-     0
-    ],
-    "AV": [
-     3,
-     2,
      0
     ],
     "LIB": [
@@ -2415,7 +2409,7 @@
    },
    "actor": "Plenaria del Senado, reforma tributaria de 2022, votación de la propuesta de eliminar el inciso 2 del parágrafo 2 del artículo 75 (37 votos por eliminarlo y 49 en contra).",
    "nuance": "La sanción se mantuvo. Votaron por eliminarla en bloque el Centro Democrático y Cambio Radical, y en su mayoría los liberales (9 contra 2) y La U (6 contra 3). La defendieron en bloque el Pacto Histórico, Alianza Verde y Comunes, y en su mayoría los conservadores (8 contra 6).",
-   "reliability": 2,
+   "reliability": 3,
    "sources": [
     {
      "name": "Gaceta del Congreso 121 de 2023 (acta 22 de la plenaria del Senado del 2 de noviembre de 2022, con la votación nominal)",
@@ -2435,7 +2429,7 @@
      0
     ],
     "AV": [
-     10,
+     9,
      0,
      0
     ],
@@ -2487,7 +2481,7 @@
     "CD": 1
    },
    "actor": "Plenaria del Senado, votación de la moción de censura (28 votos a favor y 55 en contra).",
-   "nuance": "La apoyaron en bloque los conservadores (10 votos), el Centro Democrático (9) y Cambio Radical (5). La rechazaron en bloque el Pacto Histórico, La U y Comunes, y en su mayoría los liberales (10 contra 1) y Alianza Verde (7 contra 2).",
+   "nuance": "La apoyaron en bloque los conservadores (10 votos), el Centro Democrático (9) y Cambio Radical (5). La rechazaron en bloque el Pacto Histórico, La U y Comunes, y en su mayoría los liberales (10 contra 1) y Alianza Verde (6 contra 2).",
    "reliability": 3,
    "sources": [
     {
@@ -2512,7 +2506,7 @@
      0
     ],
     "AV": [
-     7,
+     6,
      2,
      0
     ],
