@@ -1,5 +1,5 @@
 {
- "version": "2026-11-25",
+ "version": "2026-12-09",
  "parties": [
   {
    "id": "COM",
@@ -1234,7 +1234,7 @@
   {
    "id": "divorcio-unilateral",
    "theme": "sociedad",
-   "date": "21 de noviembre de 2023",
+   "date": "15 de noviembre de 2023",
    "situation": "Hoy, para divorciarse sin el acuerdo del otro cónyuge, hay que probar una causal ante un juez, como la infidelidad o el maltrato. Un proyecto de ley permite el divorcio por la sola voluntad de cualquiera de los dos, sin tener que demostrar ninguna causa. A favor se argumenta que nadie debe permanecer casado contra su voluntad; en contra, que debilita la protección del matrimonio y del cónyuge más vulnerable.",
    "question": "El divorcio por la sola voluntad de uno de los cónyuges:",
    "options": [
@@ -1248,12 +1248,17 @@
     "LIB": 0,
     "U": 0,
     "CR": 0,
+    "PC": 1,
     "CD": 0
    },
-   "actor": "Plenaria del Senado, aprobación del proyecto en segundo debate (59 votos a favor y 11 en contra).",
-   "nuance": "Casi todas las bancadas votaron a favor. Los conservadores se dividieron en partes iguales (5 y 5) y quedan sin posición; el Centro Democrático votó en su mayoría a favor (5 contra 3), igual que los liberales (4 contra 2).",
+   "actor": "Plenaria del Senado, aprobación del informe de ponencia en segundo debate (45 votos a favor según el acta, cuya lista nominal tiene 44 nombres, y 12 en contra).",
+   "nuance": "Todas las bancadas votaron a favor salvo los conservadores, que votaron en bloque en contra (8 votos). Seis días después, en la votación del articulado (59 contra 11), los conservadores se dividieron en partes iguales y el Centro Democrático (5 contra 3) y los liberales (4 contra 2) votaron en su mayoría a favor.",
    "reliability": 3,
    "sources": [
+    {
+     "name": "Gaceta del Congreso 265 de 2024 (acta 26 de la plenaria del Senado del 15 de noviembre de 2023, con la votación nominal)",
+     "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202024/GC%200265%20DE%202024.PDF"
+    },
     {
      "name": "Gaceta del Congreso 325 de 2024 (acta de la plenaria del Senado del 21 de noviembre de 2023, con la votación nominal)",
      "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202024/GC%200325%20DE%202024.PDF"
@@ -1266,38 +1271,43 @@
    "contexte": "El proyecto pasó luego por la Cámara y el Senado aprobó la conciliación el 11 de diciembre de 2024, por 55 votos contra 10.",
    "split": {
     "PH": [
-     16,
-     0,
+     14,
+     1,
      0
     ],
     "COM": [
-     3,
+     4,
      0,
      0
     ],
     "AV": [
-     8,
+     6,
      0,
      0
     ],
     "LIB": [
      4,
-     2,
+     0,
      0
     ],
     "U": [
-     8,
+     6,
      0,
      0
     ],
     "CR": [
+     3,
+     0,
+     0
+    ],
+    "PC": [
      8,
      0,
      0
     ],
     "CD": [
      5,
-     3,
+     0,
      0
     ]
    }
@@ -2013,6 +2023,521 @@
     ],
     "COM": [
      5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "congresistas-ministros",
+   "theme": "probidad",
+   "date": "11 de octubre de 2022",
+   "situation": "Hoy, un congresista que renuncia a su curul no puede ser nombrado ministro ni ocupar otro cargo público hasta un año después de la renuncia (o hasta el final de su período, si falta menos). Una reforma constitucional le permite pasar de inmediato a un cargo público, como ministro, con solo renunciar a la curul. A favor se argumenta que en muchas democracias los ministros salen del parlamento y que los partidos deben poder gobernar con sus mejores cuadros; en contra, que convierte la curul en un trampolín y facilita que los cargos públicos se usen para negociar votos en el Congreso.",
+   "question": "Que un congresista pueda renunciar y ser nombrado ministro de inmediato:",
+   "options": [
+    "Lo apruebo",
+    "Lo rechazo"
+   ],
+   "positions": {
+    "COM": 0,
+    "PH": 0,
+    "AV": 1,
+    "LIB": 0,
+    "U": 0,
+    "CR": 1,
+    "PC": 0,
+    "CD": 1
+   },
+   "actor": "Plenaria del Senado, reforma política (Proyecto de Acto Legislativo 18 de 2022 Senado), votación de las propuestas de eliminar el artículo 6 (25 votos por eliminarlo y 57 en contra).",
+   "nuance": "El artículo se mantuvo. Votaron por eliminarlo Cambio Radical en bloque (8 votos), el Centro Democrático (9 contra 1) y Alianza Verde (6 contra 3). Lo defendieron en bloque los conservadores, La U, el Pacto Histórico y Comunes, y en su mayoría los liberales (10 contra 2).",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Gaceta del Congreso 1724 de 2022 (acta 15 de la plenaria del Senado del 11 de octubre de 2022, con la votación nominal)",
+     "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202022/GC%201724%20DE%202022.PDF"
+    }
+   ],
+   "contexte": "La reforma política se hundió después en la Cámara en 2023, así que la regla actual no cambió.",
+   "split": {
+    "COM": [
+     3,
+     0,
+     0
+    ],
+    "PH": [
+     16,
+     0,
+     0
+    ],
+    "AV": [
+     6,
+     3,
+     0
+    ],
+    "LIB": [
+     10,
+     2,
+     0
+    ],
+    "U": [
+     8,
+     0,
+     0
+    ],
+    "CR": [
+     8,
+     0,
+     0
+    ],
+    "PC": [
+     14,
+     0,
+     0
+    ],
+    "CD": [
+     9,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "tasa-seguridad",
+   "theme": "justicia",
+   "date": "24 de octubre de 2022",
+   "situation": "Los departamentos y municipios financian parte de su gasto en seguridad con fondos propios. Un artículo de la ley de orden público les permite crear tasas o sobretasas para esos fondos, cobradas por ejemplo con el impuesto predial o en la factura de los servicios públicos. A favor se argumenta que las regiones necesitan recursos para su seguridad y que la Corte Constitucional había pedido precisar esta norma; en contra, que es un nuevo impuesto, sin topes claros, para los ciudadanos.",
+   "question": "Permitir a departamentos y municipios cobrar una tasa para su seguridad:",
+   "options": [
+    "Lo apruebo",
+    "Lo rechazo"
+   ],
+   "positions": {
+    "COM": 0,
+    "PH": 0,
+    "AV": 1,
+    "LIB": 1,
+    "U": 1,
+    "CR": 0,
+    "PC": 1,
+    "CD": 1
+   },
+   "actor": "Plenaria del Senado, prórroga de la Ley 418 de 1997 (Proyecto de Ley 181 de 2022 Senado), votación del artículo 12 como venía en la ponencia (34 votos a favor y 46 en contra).",
+   "nuance": "El artículo fue negado. Lo apoyaron Comunes en bloque, el Pacto Histórico (16 contra 1) y Cambio Radical (3 contra 1). Votaron en contra en bloque los conservadores y el Centro Democrático, y en su mayoría Alianza Verde (8 contra 3), los liberales (5 contra 2) y La U, por un solo voto (5 contra 4).",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Gaceta del Congreso 7 de 2023 (acta 18 de la plenaria del Senado del 24 de octubre de 2022, con la votación nominal)",
+     "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%200007%20DE%202023.PDF"
+    }
+   ],
+   "contexte": "La ley se aprobó como Ley 2272 de 2022. Esta pregunta refleja la votación del Senado, no el texto final conciliado con la Cámara.",
+   "split": {
+    "COM": [
+     4,
+     0,
+     0
+    ],
+    "PH": [
+     16,
+     1,
+     0
+    ],
+    "AV": [
+     8,
+     3,
+     0
+    ],
+    "LIB": [
+     5,
+     2,
+     0
+    ],
+    "U": [
+     5,
+     4,
+     0
+    ],
+    "CR": [
+     3,
+     1,
+     0
+    ],
+    "PC": [
+     10,
+     0,
+     0
+    ],
+    "CD": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "consejos-territoriales-agua",
+   "theme": "ambiente",
+   "date": "2 de mayo de 2023",
+   "situation": "La planificación del agua se hace hoy por cuencas, con planes de ordenamiento a cargo de las corporaciones ambientales. Un artículo del Plan Nacional de Desarrollo crea consejos territoriales del agua, donde comunidades, usuarios y autoridades acuerden el uso del agua en un territorio, más allá de una sola cuenca. A favor se argumenta que ayuda a resolver los conflictos por el agua, por ejemplo en los páramos; en contra, que duplica las funciones de los planes y entidades que ya existen.",
+   "question": "Crear consejos territoriales del agua:",
+   "options": [
+    "Lo apruebo",
+    "Lo rechazo"
+   ],
+   "positions": {
+    "COM": 0,
+    "PH": 0,
+    "AV": 0,
+    "LIB": 0,
+    "U": 1,
+    "CR": 1,
+    "PC": 1,
+    "CD": 1
+   },
+   "actor": "Plenaria del Senado, Plan Nacional de Desarrollo, votación de la propuesta de eliminar el artículo 30 (31 votos por eliminarlo y 36 en contra).",
+   "nuance": "El artículo se mantuvo. Votaron por eliminarlo en bloque el Centro Democrático (13 votos), los conservadores (6), La U (5) y Cambio Radical (4). Lo defendieron en bloque el Pacto Histórico y Comunes, y en su mayoría Alianza Verde (7 contra 1) y los liberales (6 contra 1).",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Gaceta del Congreso 889 de 2023 (acta de la plenaria del Senado del 2 de mayo de 2023, con la votación nominal)",
+     "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%200889%20DE%202023.PDF"
+    }
+   ],
+   "contexte": "El Plan Nacional de Desarrollo quedó como Ley 2294 de 2023. Esta pregunta refleja la votación del Senado, no el texto final conciliado con la Cámara.",
+   "split": {
+    "COM": [
+     3,
+     0,
+     0
+    ],
+    "PH": [
+     14,
+     0,
+     0
+    ],
+    "AV": [
+     7,
+     1,
+     0
+    ],
+    "LIB": [
+     6,
+     1,
+     0
+    ],
+    "U": [
+     5,
+     0,
+     0
+    ],
+    "CR": [
+     4,
+     0,
+     0
+    ],
+    "PC": [
+     6,
+     0,
+     0
+    ],
+    "CD": [
+     13,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "domicilio-electoral",
+   "theme": "probidad",
+   "date": "16 de mayo de 2023",
+   "situation": "Para combatir el trasteo de votos (inscribir cédulas en un municipio donde no se vive), un artículo del nuevo Código Electoral obliga a cada ciudadano a actualizar su domicilio electoral ante la Registraduría cuando se muda, con una sanción si no lo hace. A favor se argumenta que es la forma de acabar con el trasteo de votos; en contra, que impone una carga y una sanción a todos los ciudadanos, incluidos los desplazados, y afecta su intimidad.",
+   "question": "Obligar a actualizar el domicilio electoral al mudarse:",
+   "options": [
+    "Lo apruebo",
+    "Lo rechazo"
+   ],
+   "positions": {
+    "COM": 1,
+    "PH": 1,
+    "AV": 1,
+    "LIB": 0,
+    "U": 1,
+    "CR": 0,
+    "PC": 0,
+    "CD": 1
+   },
+   "actor": "Plenaria del Senado, Código Electoral (Proyecto de Ley Estatutaria 111 de 2022 Senado), votación de la propuesta de eliminar el artículo 45 (34 votos por eliminarlo y 25 en contra).",
+   "nuance": "Votaron por eliminar la obligación en bloque Alianza Verde, Comunes y La U, y en su mayoría el Pacto Histórico (10 contra 2) y el Centro Democrático (4 contra 2). La defendieron Cambio Radical en bloque (8 votos) y en su mayoría los conservadores (7 contra 4) y los liberales (6 contra 2).",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Gaceta del Congreso 1257 de 2023 (acta 51 de la plenaria del Senado del 16 de mayo de 2023, con la votación nominal)",
+     "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202023/GC%201257%20DE%202023.PDF"
+    }
+   ],
+   "contexte": "Por ser ley estatutaria se necesitaban 54 votos: ni la eliminación ni el artículo modificado (con jornadas pedagógicas y un curso en lugar de multa) los alcanzaron, y el artículo quedó por fuera.",
+   "split": {
+    "COM": [
+     3,
+     0,
+     0
+    ],
+    "PH": [
+     10,
+     2,
+     0
+    ],
+    "AV": [
+     6,
+     0,
+     0
+    ],
+    "LIB": [
+     6,
+     2,
+     0
+    ],
+    "U": [
+     3,
+     0,
+     0
+    ],
+    "CR": [
+     8,
+     0,
+     0
+    ],
+    "PC": [
+     7,
+     4,
+     0
+    ],
+    "CD": [
+     4,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "id": "segundos-ocupantes",
+   "theme": "campo",
+   "date": "29 de mayo de 2024",
+   "situation": "Cuando un juez ordena devolver una tierra a una víctima de despojo, a veces el predio lo ocupa una familia pobre que llegó después y no participó en el despojo (un «segundo ocupante»). Un proyecto de ley regula en la ley de víctimas y restitución de tierras la situación de estos ocupantes vulnerables, para que reciban atención o compensación. A favor se argumenta que protege a familias pobres que actuaron de buena fe; en contra, que puede demorar o debilitar la restitución a las víctimas.",
+   "question": "Regular y proteger a los segundos ocupantes vulnerables:",
+   "options": [
+    "Lo apruebo",
+    "Lo rechazo"
+   ],
+   "positions": {
+    "COM": 0,
+    "PH": 1,
+    "AV": 0,
+    "LIB": 0,
+    "U": 0,
+    "CR": 0,
+    "PC": 0,
+    "CD": 0
+   },
+   "actor": "Plenaria del Senado, aprobación del informe de ponencia del Proyecto de Ley 05 de 2022 Senado en segundo debate (50 votos a favor y 14 en contra).",
+   "nuance": "Solo el Pacto Histórico votó en contra (10 contra 1). Votaron a favor en bloque los liberales, La U, el Centro Democrático y Comunes, y en su mayoría Cambio Radical (8 contra 1), los conservadores (7 contra 1) y Alianza Verde (3 contra 2).",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Gaceta del Congreso 1815 de 2024 (acta 71 de la plenaria del Senado del 29 de mayo de 2024, con la votación nominal)",
+     "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202024/GC%201815%20DE%202024.PDF"
+    }
+   ],
+   "contexte": "El proyecto pasó a la Cámara de Representantes.",
+   "split": {
+    "COM": [
+     2,
+     0,
+     0
+    ],
+    "PH": [
+     10,
+     1,
+     0
+    ],
+    "AV": [
+     3,
+     2,
+     0
+    ],
+    "LIB": [
+     10,
+     0,
+     0
+    ],
+    "U": [
+     8,
+     0,
+     0
+    ],
+    "CR": [
+     8,
+     1,
+     0
+    ],
+    "PC": [
+     7,
+     1,
+     0
+    ],
+    "CD": [
+     10,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "evasion-penal",
+   "theme": "impuestos",
+   "date": "2 de noviembre de 2022",
+   "situation": "Una reforma tributaria incluye una norma que castiga con cárcel la evasión de impuestos por más de 1.000 millones de pesos cuando se repite tres años seguidos. Se vota la propuesta de eliminar esa parte. A favor de mantenerla se argumenta que la evasión grande y reiterada es un robo al Estado y debe tener castigo penal; a favor de eliminarla, que el cobro y las multas bastan y que la cárcel no es la vía para recaudar.",
+   "question": "Castigar con cárcel la evasión grande y repetida:",
+   "options": [
+    "Mantener la sanción penal",
+    "Eliminarla"
+   ],
+   "positions": {
+    "COM": 0,
+    "PH": 0,
+    "AV": 0,
+    "LIB": 1,
+    "U": 1,
+    "CR": 1,
+    "PC": 0,
+    "CD": 1
+   },
+   "actor": "Plenaria del Senado, reforma tributaria de 2022, votación de la propuesta de eliminar el inciso 2 del parágrafo 2 del artículo 75 (37 votos por eliminarlo y 49 en contra).",
+   "nuance": "La sanción se mantuvo. Votaron por eliminarla en bloque el Centro Democrático y Cambio Radical, y en su mayoría los liberales (9 contra 2) y La U (6 contra 3). La defendieron en bloque el Pacto Histórico, Alianza Verde y Comunes, y en su mayoría los conservadores (8 contra 6).",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Gaceta del Congreso 121 de 2023 (acta 22 de la plenaria del Senado del 2 de noviembre de 2022, con la votación nominal)",
+     "url": "https://apicongresovisible.uniandes.edu.co/uploads/votacion/14430/gaceta_121.pdf"
+    }
+   ],
+   "contexte": "La reforma se aprobó como Ley 2277 de 2022. El contenido de la norma se describe según la explicación dada en la plenaria antes de la votación.",
+   "split": {
+    "COM": [
+     4,
+     0,
+     0
+    ],
+    "PH": [
+     20,
+     0,
+     0
+    ],
+    "AV": [
+     10,
+     0,
+     0
+    ],
+    "LIB": [
+     9,
+     2,
+     0
+    ],
+    "U": [
+     6,
+     3,
+     0
+    ],
+    "CR": [
+     5,
+     0,
+     0
+    ],
+    "PC": [
+     8,
+     6,
+     0
+    ],
+    "CD": [
+     10,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "censura-mindefensa",
+   "theme": "justicia",
+   "date": "19 de marzo de 2024",
+   "situation": "En el Senado se vota una moción de censura para sacar del cargo al ministro de Defensa. A favor de la censura se argumenta que la seguridad se deterioró, que las Fuerzas Militares se debilitaron y que los grupos armados siguieron reclutando menores durante los ceses al fuego; en contra, que varios indicadores mejoraron (más soldados, menos homicidios y hurtos en algunas ciudades) y que la censura es un castigo político.",
+   "question": "La moción de censura contra el ministro de Defensa:",
+   "options": [
+    "La rechazo",
+    "La apoyo"
+   ],
+   "positions": {
+    "COM": 0,
+    "PH": 0,
+    "AV": 0,
+    "LIB": 0,
+    "U": 0,
+    "CR": 1,
+    "PC": 1,
+    "CD": 1
+   },
+   "actor": "Plenaria del Senado, votación de la moción de censura (28 votos a favor y 55 en contra).",
+   "nuance": "La apoyaron en bloque los conservadores (10 votos), el Centro Democrático (9) y Cambio Radical (5). La rechazaron en bloque el Pacto Histórico, La U y Comunes, y en su mayoría los liberales (10 contra 1) y Alianza Verde (7 contra 2).",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Gaceta del Congreso 1462 de 2024 (acta 48 de la plenaria del Senado del 19 de marzo de 2024, con la votación nominal)",
+     "url": "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO/GACETA%20DEL%20CONGRESO/GACETA%20DEL%20CONGRESO%202024/GC%201462%20DE%202024.PDF"
+    },
+    {
+     "name": "El Heraldo, «Senado negó moción de censura contra el ministro de Defensa Iván Velásquez», 20 de marzo de 2024",
+     "url": "https://www.elheraldo.co/politica/senado-nego-mocion-de-censura-contra-el-ministro-de-defensa-ivan-velasquez-1079895"
+    }
+   ],
+   "contexte": "La moción se negó y el ministro siguió en el cargo. Una moción de censura aprobada obliga al ministro a dejar el cargo.",
+   "split": {
+    "COM": [
+     5,
+     0,
+     0
+    ],
+    "PH": [
+     18,
+     0,
+     0
+    ],
+    "AV": [
+     7,
+     2,
+     0
+    ],
+    "LIB": [
+     10,
+     1,
+     0
+    ],
+    "U": [
+     9,
+     0,
+     0
+    ],
+    "CR": [
+     5,
+     0,
+     0
+    ],
+    "PC": [
+     10,
+     0,
+     0
+    ],
+    "CD": [
+     9,
      0,
      0
     ]

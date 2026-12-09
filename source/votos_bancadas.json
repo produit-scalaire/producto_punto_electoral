@@ -502,44 +502,44 @@
   ]
  },
  "divorcio-unilateral": {
-  "_fuente": "Gaceta 325 de 2024, plenaria del Senado del 21 nov 2023 (listas nominales de la Gaceta cruzadas con el padrón de Congreso Visible); [sí, no, 0]",
+  "_fuente": "Gaceta 265 de 2024, plenaria del Senado del 15 nov 2023, ponencia (45 sí, 12 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
   "AV": [
-   8,
+   6,
    0,
    0
   ],
   "CD": [
    5,
-   3,
+   0,
    0
   ],
   "COM": [
-   3,
+   4,
    0,
    0
   ],
   "CR": [
-   8,
+   3,
    0,
    0
   ],
   "LIB": [
    4,
-   2,
-   0
-  ],
-  "PC": [
-   5,
-   5,
-   0
-  ],
-  "PH": [
-   16,
    0,
    0
   ],
-  "U": [
+  "PC": [
+   0,
    8,
+   0
+  ],
+  "PH": [
+   14,
+   1,
+   0
+  ],
+  "U": [
+   6,
    0,
    0
   ]
@@ -1133,6 +1133,307 @@
   "CD": [
    14,
    0,
+   0
+  ]
+ },
+ "congresistas-ministros": {
+  "_fuente": "Gaceta 1724 de 2022, plenaria del Senado del 11 oct 2022, eliminación del art. 6 (25 sí, 57 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
+  "AV": [
+   6,
+   3,
+   0
+  ],
+  "CD": [
+   9,
+   1,
+   0
+  ],
+  "COM": [
+   0,
+   3,
+   0
+  ],
+  "CR": [
+   8,
+   0,
+   0
+  ],
+  "LIB": [
+   2,
+   10,
+   0
+  ],
+  "PC": [
+   0,
+   14,
+   0
+  ],
+  "PH": [
+   0,
+   16,
+   0
+  ],
+  "U": [
+   0,
+   8,
+   0
+  ]
+ },
+ "tasa-seguridad": {
+  "_fuente": "Gaceta 7 de 2023, plenaria del Senado del 24 oct 2022, art. 12 como en la ponencia (34 sí, 46 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
+  "AV": [
+   3,
+   8,
+   0
+  ],
+  "CD": [
+   0,
+   12,
+   0
+  ],
+  "COM": [
+   4,
+   0,
+   0
+  ],
+  "CR": [
+   3,
+   1,
+   0
+  ],
+  "LIB": [
+   2,
+   5,
+   0
+  ],
+  "PC": [
+   0,
+   10,
+   0
+  ],
+  "PH": [
+   16,
+   1,
+   0
+  ],
+  "U": [
+   4,
+   5,
+   0
+  ]
+ },
+ "consejos-territoriales-agua": {
+  "_fuente": "Gaceta 889 de 2023, plenaria del Senado del 2 may 2023, eliminación del art. 30 (31 sí, 36 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
+  "AV": [
+   1,
+   7,
+   0
+  ],
+  "CD": [
+   13,
+   0,
+   0
+  ],
+  "COM": [
+   0,
+   3,
+   0
+  ],
+  "CR": [
+   4,
+   0,
+   0
+  ],
+  "LIB": [
+   1,
+   6,
+   0
+  ],
+  "PC": [
+   6,
+   0,
+   0
+  ],
+  "PH": [
+   0,
+   14,
+   0
+  ],
+  "U": [
+   5,
+   0,
+   0
+  ]
+ },
+ "domicilio-electoral": {
+  "_fuente": "Gaceta 1257 de 2023, plenaria del Senado del 16 may 2023, eliminación del art. 45 (34 sí, 25 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
+  "AV": [
+   6,
+   0,
+   0
+  ],
+  "CD": [
+   4,
+   2,
+   0
+  ],
+  "COM": [
+   3,
+   0,
+   0
+  ],
+  "CR": [
+   0,
+   8,
+   0
+  ],
+  "LIB": [
+   2,
+   6,
+   0
+  ],
+  "PC": [
+   4,
+   7,
+   0
+  ],
+  "PH": [
+   10,
+   2,
+   0
+  ],
+  "U": [
+   3,
+   0,
+   0
+  ]
+ },
+ "segundos-ocupantes": {
+  "_fuente": "Gaceta 1815 de 2024, plenaria del Senado del 29 may 2024, ponencia del PL 05 de 2022 (50 sí, 14 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
+  "AV": [
+   3,
+   2,
+   0
+  ],
+  "CD": [
+   10,
+   0,
+   0
+  ],
+  "COM": [
+   2,
+   0,
+   0
+  ],
+  "CR": [
+   8,
+   1,
+   0
+  ],
+  "LIB": [
+   10,
+   0,
+   0
+  ],
+  "PC": [
+   7,
+   1,
+   0
+  ],
+  "PH": [
+   1,
+   10,
+   0
+  ],
+  "U": [
+   8,
+   0,
+   0
+  ]
+ },
+ "evasion-penal": {
+  "_fuente": "Gaceta 121 de 2023, plenaria del Senado del 2 nov 2022, eliminación del inciso 2 del parágrafo 2 del art. 75 (37 sí, 49 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
+  "AV": [
+   0,
+   10,
+   0
+  ],
+  "CD": [
+   10,
+   0,
+   0
+  ],
+  "COM": [
+   0,
+   4,
+   0
+  ],
+  "CR": [
+   5,
+   0,
+   0
+  ],
+  "LIB": [
+   9,
+   2,
+   0
+  ],
+  "PC": [
+   6,
+   8,
+   0
+  ],
+  "PH": [
+   0,
+   20,
+   0
+  ],
+  "U": [
+   6,
+   3,
+   0
+  ]
+ },
+ "censura-mindefensa": {
+  "_fuente": "Gaceta 1462 de 2024, plenaria del Senado del 19 mar 2024, moción de censura (28 sí, 55 no), listas nominales cruzadas con el padrón de Congreso Visible, con reemplazos; [sí, no, 0]",
+  "AV": [
+   2,
+   7,
+   0
+  ],
+  "CD": [
+   9,
+   0,
+   0
+  ],
+  "COM": [
+   0,
+   5,
+   0
+  ],
+  "CR": [
+   5,
+   0,
+   0
+  ],
+  "LIB": [
+   1,
+   10,
+   0
+  ],
+  "PC": [
+   10,
+   0,
+   0
+  ],
+  "PH": [
+   0,
+   18,
+   0
+  ],
+  "U": [
+   0,
+   9,
    0
   ]
  }

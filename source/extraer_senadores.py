@@ -20,7 +20,6 @@ VOTOS = {
  'pension-semanas-mujeres': (gc(1813, 2024), 'artículo 36 con la proposición modificativa', 43, 40),
  'cannabis-uso-adulto': (gc(1361, 2023), 'Proposición Positiva con que termina el Informe de Ponencia al Proyecto de Acto Legislativo número 33', 47, 43),
  'censura-irene-velez': (gc(433, 2023), 'moción de censura', 16, 58),
- 'divorcio-unilateral': (gc(325, 2024), 'omisión de la lectura del articulado, el articulado en bloque con la proposición modificativa al artículo 3', 59, 11),
  'ministerio-igualdad': (gc(244, 2023), 'proposición positiva con que termina el informe de ponencia al Proyecto de ley número 222', 66, 11),
  'igualdad-cuidadoras-animales': (gc(244, 2023), 'proposición al artículo 5° presentado por la honorable Senadora Andrea Padilla', 23, 50),
  'singapur-alianza-pacifico': (gc(16, 2023), 'proposición positiva con que termina el Informe de Ponencia del Proyecto de ley número 375', 71, 12),
@@ -32,6 +31,15 @@ VOTOS = {
  'transferencias-energia-renovable': (gc(889, 2023), 'proposiciones de eliminación al artículo 207', 59, 21),
  'congresistas-otra-actividad': (gc(19, 2024), 'artículo nuevo presentado por el honorable Senador Carlos Manuel Meisel', 63, 31),
  'gas-vivienda-social': (gc(448, 2024), 'proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 231', 46, 21),
+ # el acta anuncia 45 por el sí, pero su lista nominal tiene 44 nombres
+ 'divorcio-unilateral': (gc(265, 2024), 'proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 064 de 2023', 44, 12),
+ 'congresistas-ministros': (gc(1724, 2022), 'proposiciones de eliminación al artículo 6', 25, 57),
+ 'tasa-seguridad': (gc(7, 2023), 'artículo 12 como viene en la ponencia', 34, 46),
+ 'consejos-territoriales-agua': (gc(889, 2023), 'proposición de eliminación al artículo 30', 31, 36),
+ 'domicilio-electoral': (gc(1257, 2023), 'proposición eliminación del artículo 45', 34, 25),
+ 'segundos-ocupantes': (gc(1815, 2024), 'proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 05 de 2022', 50, 14),
+ 'evasion-penal': ('https://apicongresovisible.uniandes.edu.co/uploads/votacion/14430/gaceta_121.pdf', 'proposición al artículo 75 explicado', 37, 49),
+ 'censura-mindefensa': (gc(1462, 2024), 'moción de censura', 28, 55),
 }
 # Comisión Séptima: el acta transcribe el llamado a lista (no hay listas por el sí y por el no); votos leídos uno por uno
 LLAMADO = {
